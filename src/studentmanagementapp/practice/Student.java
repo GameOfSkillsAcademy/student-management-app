@@ -6,6 +6,8 @@ public class Student {
 		
 		
 	   System.out.println("Hello World");  	
+
+		int amount=200;
 	
 	}
 
